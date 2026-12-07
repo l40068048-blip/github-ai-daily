@@ -1,0 +1,117 @@
+# 🤖 GitHub AI 日报 - 2026-12-07
+
+> 每日自动生成，筛选自 [GitHub Trending](https://github.com/trending?since=daily)
+
+---
+
+## 📊 概览
+
+| 指标 | 数值 |
+|------|------|
+| 今日热门仓库总数 | 12 |
+| AI 相关项目数 | 8 |
+
+---
+
+## 🏆 AI 相关热门项目
+
+### 1. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+
+在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。
+> Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+
+---
+
+### 2. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
+
+Bitcoin Core集成/暂存树
+> Bitcoin Core integration/staging tree
+
+---
+
+### 3. [jundot/omlx](https://github.com/jundot/omlx)
+
+适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理
+> LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+
+---
+
+### 4. [Infisical/infisical](https://github.com/Infisical/infisical)
+
+Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。
+> Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
+---
+
+### 5. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+
+适用于编码代理的 Chrome DevTools
+> Chrome DevTools for coding agents
+
+---
+
+### 6. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
+
+代理技能：将任何流程、想法或问题设计成 ICM 工作空间（文件夹结构作为代理架构），或将现有文件夹重构为一个工作空间
+> Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+
+---
+
+### 7. [unslothai/unsloth](https://github.com/unslothai/unsloth)
+
+用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。
+> Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+
+---
+
+### 8. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+用于红队的自主黑客代理
+> Autonomous Hacking Agent for Red Team
+
+---
+
+## 📰 Claude & Codex 最新资讯
+
+### Hacker News 热门讨论
+
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)  —  🔺1230 HN  👤 aghuang
+- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)  —  🔺408 HN  👤 speckx
+- [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals)  —  🔺402 HN  👤 eatitraw
+- [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495)  —  🔺389 HN  👤 bennydog224
+- [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone)  —  🔺320 HN  👤 oleksg
+- [Claude refuses to share information on Dario Amodei's wife](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/)  —  🔺162 HN  👤 mgh2
+- [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/)  —  🔺127 HN  👤 flawn
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/)  —  🔺90 HN  👤 robbiet480
+
+### 热门仓库
+
+- ⭐317900 **[affaan-m/ECC](https://github.com/affaan-m/ECC)**  
+  代理性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和“研究先行”开发。
+> The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+- ⭐206210 **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)**  
+  让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。
+> Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+
+- ⭐158380 **[anthropics/claude-code](https://github.com/anthropics/claude-code)**  
+  Claude Code 是一款智能编码工具，它驻留在您的终端中，能够理解您的代码库，并通过执行日常任务、解释复杂代码以及处理 Git 工作流来帮助您更快地编写代码——所有这些都通过自然语言命令来实现。
+> Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+
+- ⭐145065 **[x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)**  
+  FULL Augment Code、Claude Code、Cluely、CodeBuddy、Comet、Cursor、Devin AI、Junie、Kiro、Leap.new、Lovable、Manus、NotionAI、Orchids.app、Perplexity、Poke、Qoder、Replit、Same.dev、Trae、Traycer AI、VSCode Agent、Warp.dev、Windsurf、Xcode、Z.ai Code、Dia 和 v0。（以及其他开源）系统提示、内部工具和 AI 模型
+> FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
+
+- ⭐142761 **[garrytan/gstack](https://github.com/garrytan/gstack)**  
+  您可以信赖的由代理编写的代码：针对Claude Code和其他编码代理的审核、QA、破坏性命令防护以及附带自身证据的PR。
+> Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
+
+- ⭐137510 **[openai/codex](https://github.com/openai/codex)**  
+  在终端中运行的轻量级编码代理
+> Lightweight coding agent that runs in your terminal
+
+
+---
+
+*数据来源: [GitHub Trending](https://github.com/trending?since=daily) | [Hacker News](https://news.ycombinator.com/) | [GitHub Search](https://github.com/search)*
+*生成时间: 2026-12-07 09:11 UTC*
